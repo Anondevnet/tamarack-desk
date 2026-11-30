@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tamarack Desk mark">
+  <title>Tamarack Desk mark</title>
+  <rect width="64" height="64" rx="16" fill="#12383A"/>
+  <path d="M14 14h36a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H31l-9 9v-9h-8a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6Z" fill="none" stroke="#D9A441" stroke-width="2.6" stroke-linejoin="round" transform="translate(-3 -3) scale(1.0)"/>
+  <g stroke="#D9A441" stroke-width="2.6" stroke-linecap="round" fill="none">
+    <path d="M32 14v26"/>
+    <path d="M32 19l-5 3M32 19l5 3"/>
+    <path d="M32 25l-8 4M32 25l8 4"/>
+    <path d="M32 31l-10 4M32 31l10 4"/>
+    <path d="M32 37l-7 3M32 37l7 3"/>
+  </g>
+</svg>
